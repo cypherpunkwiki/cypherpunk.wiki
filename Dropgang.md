@@ -1,0 +1,1 @@
+Dropgangs are compartmentalized, multi-level organizations that distribute goods, usually illicit, via dead drops. They usually use encrypted messengers and often cryptocurrencies to interact with customers.
